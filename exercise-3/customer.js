@@ -8,5 +8,5 @@ var Customer = /** @class */ (function () {
     };
     return Customer;
 }());
-var customer = new Customer("Dhairya", "Gohel");
+var customer = new Customer("Tirth", "Rabadiya");
 customer.greeter();

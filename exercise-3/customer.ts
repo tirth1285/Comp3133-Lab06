@@ -12,5 +12,5 @@ class Customer {
     }
 }
 
-let customer = new Customer("Dhairya", "Gohel");
+let customer = new Customer("Tirth", "Rabadiya");
 customer.greeter();

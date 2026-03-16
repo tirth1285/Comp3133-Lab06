@@ -8,6 +8,6 @@ class Customer {
 }
 
 let customer = new Customer();
-customer.firstName = "Dhairya";
-customer.lastName = "Gohel";
+customer.firstName = "Tirth";
+customer.lastName = "Rabadiya";
 customer.greeter();

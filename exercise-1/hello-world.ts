@@ -1,5 +1,5 @@
-let firstName: string = "Dhairya";
-let lastName: string = "Gohel";
+let firstName: string = "Tirth";
+let lastName: string = "Rabadiya";
 
 const greet = (first: string, last: string): void => {
     console.log(`Hello ${first} ${last}`);

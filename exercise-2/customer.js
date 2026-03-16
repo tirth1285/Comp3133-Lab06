@@ -7,6 +7,6 @@ var Customer = /** @class */ (function () {
     return Customer;
 }());
 var customer = new Customer();
-customer.firstName = "Dhairya";
-customer.lastName = "Gohel";
+customer.firstName = "Tirth";
+customer.lastName = "Rabadiya";
 customer.greeter();
